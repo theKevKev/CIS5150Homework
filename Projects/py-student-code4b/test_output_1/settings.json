@@ -1,0 +1,5 @@
+{
+  "seed": 1,
+  "rho": 10,
+  "data_source": "numpy"
+}
